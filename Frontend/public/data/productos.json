@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "nombre": "Burguer Simple",
+    "descripcion": "Carne, queso y pan de papa",
+    "precio": 4500,
+    "stock": 20,
+    "imagen": "/img/burger-simple.jpg",
+    "disponible": true,
+    "categoriaId": 1
+  },
+  {
+    "id": 2,
+    "nombre": "Burguer Doble",
+    "descripcion": "Doble carne, doble queso y panceta",
+    "precio": 6200,
+    "stock": 15,
+    "imagen": "/img/burger-doble.jpg",
+    "disponible": true,
+    "categoriaId": 1
+  },
+  {
+    "id": 3,
+    "nombre": "Gaseosa Cola 500ml",
+    "descripcion": "Botella individual bien fría",
+    "precio": 1500,
+    "stock": 40,
+    "imagen": "/img/gaseosa-cola.jpg",
+    "disponible": true,
+    "categoriaId": 2
+  },
+  {
+    "id": 4,
+    "nombre": "Limonada",
+    "descripcion": "Limonada natural con menta",
+    "precio": 2000,
+    "stock": 25,
+    "imagen": "/img/limonada.jpg",
+    "disponible": true,
+    "categoriaId": 2
+  },
+  {
+    "id": 5,
+    "nombre": "Brownie con helado",
+    "descripcion": "Brownie tibio con bocha de dulce de leche",
+    "precio": 3200,
+    "stock": 10,
+    "imagen": "/img/brownie.jpg",
+    "disponible": true,
+    "categoriaId": 3
+  }
+]

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <title>Food Store - Carrito</title>
+</head>
+<body>
+<header>
+    <a href="/src/pages/store/home/home.html">← Seguir comprando</a>
+</header>
+
+<main>
+    <h1>Tu carrito</h1>
+    <section id="items"></section>
+    <section id="resumen"></section>
+    <form id="form-checkout">
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" required />
+
+        <label for="forma-pago">Forma de pago</label>
+        <select id="forma-pago" required>
+            <option value="">Elegí una opción</option>
+            <option value="TARJETA">Tarjeta</option>
+            <option value="TRANSFERENCIA">Transferencia</option>
+            <option value="EFECTIVO">Efectivo</option>
+        </select>
+
+        <p id="mensaje-checkout" style="color: red"></p>
+        <button type="submit">Confirmar pedido</button>
+    </form>
+</main>
+
+<script type="module" src="./cart.ts"></script>
+</body>
+</html>

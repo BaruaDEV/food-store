@@ -1,0 +1,212 @@
+:root {
+    --color-primario: #ff6347;
+    --color-secundario: #f0f0f0;
+    --color-fondo: #333;
+    --color-blanco: #fff;
+    --color-borde: #ddd;
+    --color-focus: #ff4500;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+    min-height: 100vh;
+}
+
+/* ---------- Header y navegación ---------- */
+header {
+    background-color: var(--color-fondo);
+    color: var(--color-blanco);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* ---------- Contenido ---------- */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ---------- Links y botones ---------- */
+a {
+    text-decoration: none;
+    color: var(--color-primario);
+    padding: 5px 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+header a {
+    color: var(--color-blanco);
+}
+
+button {
+    background-color: var(--color-primario);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: var(--color-focus);
+}
+
+button:disabled {
+    background-color: #bbb;
+    cursor: not-allowed;
+}
+
+/* ---------- Formularios ---------- */
+form {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    max-width: 420px;
+    margin: 20px auto;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input,
+select {
+    padding: 10px;
+    margin-bottom: 12px;
+    border: none;
+    border-bottom: 2px solid var(--color-borde);
+    outline: none;
+    font-size: 16px;
+    background-color: #fff;
+}
+
+input:focus,
+select:focus {
+    border-bottom-color: var(--color-primario);
+}
+
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+form button {
+    align-self: flex-start;
+    margin-bottom: 10px;
+}
+
+/* ---------- Tarjetas ---------- */
+article {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+}
+
+article h3 {
+    margin-top: 0;
+}
+
+/* ---------- Catálogo ---------- */
+#lista-productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#lista-productos article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+#lista-productos img {
+    width: 100%;
+    max-width: 220px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Buscador y filtro del catálogo */
+main > section:first-child {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+main > section:first-child input,
+main > section:first-child select {
+    margin-bottom: 0;
+    border: 1px solid var(--color-borde);
+    border-radius: 4px;
+}
+
+main > section:first-child input {
+    flex: 1;
+}
+
+/* ---------- Detalle ---------- */
+#detalle {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+#detalle img {
+    max-width: 100%;
+    border-radius: 4px;
+}
+
+/* ---------- Listas del admin ---------- */
+article button {
+    margin-left: 8px;
+}
+
+@media (max-width: 800px) {
+    #lista-productos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---------- Login y registro ---------- */
+main.auth {
+    max-width: 460px;
+    text-align: center;
+}
+
+main.auth form {
+    text-align: left;
+}

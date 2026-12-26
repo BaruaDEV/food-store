@@ -1,0 +1,5 @@
+[
+  { "id": 1, "nombre": "Hamburguesas", "descripcion": "Hamburguesas artesanales" },
+  { "id": 2, "nombre": "Bebidas", "descripcion": "Gaseosas, jugos y aguas" },
+  { "id": 3, "nombre": "Postres", "descripcion": "Dulces para cerrar la comida" }
+]

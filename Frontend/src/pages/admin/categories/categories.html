@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <title>Food Store - Admin categorías</title>
+</head>
+<body>
+<header>
+    <a href="/src/pages/admin/adminHome/adminHome.html">← Panel</a>
+</header>
+
+<main>
+    <h1>Categorías</h1>
+
+    <form id="form-categoria">
+        <input type="hidden" id="categoria-id" />
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" required />
+        <label for="descripcion">Descripción</label>
+        <input type="text" id="descripcion" />
+        <p id="mensaje" style="color: red"></p>
+        <button type="submit" id="btn-guardar">Crear</button>
+        <button type="button" id="btn-cancelar" hidden>Cancelar edición</button>
+    </form>
+
+    <section id="lista"></section>
+</main>
+
+<script type="module" src="./categories.ts"></script>
+</body>
+</html>

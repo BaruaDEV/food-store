@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <title>Food Store - Admin pedidos</title>
+</head>
+<body>
+<header>
+    <a href="/src/pages/admin/adminHome/adminHome.html">← Panel</a>
+</header>
+
+<main>
+    <h1>Pedidos</h1>
+
+    <label for="filtro-estado">Filtrar por estado</label>
+    <select id="filtro-estado">
+        <option value="">Todos</option>
+        <option value="PENDIENTE">PENDIENTE</option>
+        <option value="CONFIRMADO">CONFIRMADO</option>
+        <option value="TERMINADO">TERMINADO</option>
+        <option value="CANCELADO">CANCELADO</option>
+    </select>
+
+    <section id="lista"></section>
+</main>
+
+<script type="module" src="./orders.ts"></script>
+</body>
+</html>

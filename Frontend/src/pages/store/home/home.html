@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <title>Food Store - Catálogo</title>
+</head>
+<body>
+<header>
+    <h1>Food Store</h1>
+    <nav>
+        <span id="saludo"></span>
+        <a href="/src/pages/store/cart/cart.html">Carrito</a>
+        <a href="/src/pages/client/orders/orders.html">Mis pedidos</a>
+        <button id="btn-logout">Cerrar sesión</button>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <input type="search" id="buscador" placeholder="Buscar producto..." />
+        <select id="filtro-categoria">
+            <option value="">Todas las categorías</option>
+        </select>
+    </section>
+
+    <section id="lista-productos"></section>
+</main>
+
+<script type="module" src="./home.ts"></script>
+</body>
+</html>

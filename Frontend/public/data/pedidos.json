@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "idUsuario": 2,
+    "fecha": "2026-11-10",
+    "estado": "TERMINADO",
+    "formaPago": "TARJETA",
+    "telefono": "1155550002",
+    "envio": 500,
+    "total": 11000,
+    "detalle": [
+      {"idProducto": 1,"nombre": "Burguer Simple","cantidad":  2, "subtotal": 9000},
+      {"idProducto": 3,"nombre": "Gaseosa Cola 500ml","cantidad":  1, "subtotal": 1500}]
+  },
+  {
+    "id": 2,
+    "usuarioId": 2,
+    "fecha": "2026-11-15",
+    "estado": "PENDIENTE",
+    "formaPago": "EFECTIVO",
+    "telefono": "1155550002",
+    "envio": 500,
+    "total": 3700,
+    "detalles": [
+      { "productoId": 5, "nombre": "Brownie con helado", "cantidad": 1, "subtotal": 3200 }
+    ]
+  }
+]

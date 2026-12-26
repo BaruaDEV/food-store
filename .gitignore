@@ -1,0 +1,7 @@
+.idea/
+node_modules/
+dist/
+.gradle/
+build/
+Backend/data/
+*zip
